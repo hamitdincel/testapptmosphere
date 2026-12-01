@@ -1,0 +1,7 @@
+# Paylaşımlı hostingde belge kökünü "public" yapamıyorsanız:
+# projenin tamamını public_html'e yükleyin; bu dosya istekleri public/ klasörüne yönlendirir
+# ve app/, storage/ gibi klasörleri dışarıya kapatır.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
