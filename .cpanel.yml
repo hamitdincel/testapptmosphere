@@ -1,0 +1,8 @@
+
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/u2919204/public_html/admin
+    - /bin/cp -R app "$DEPLOYPATH"
+    - /bin/cp -R public "$DEPLOYPATH"
+    - /bin/cp -R storage "$DEPLOYPATH"
+    - /bin/cp .htaccess "$DEPLOYPATH/.htaccess"
